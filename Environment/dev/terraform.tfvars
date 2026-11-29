@@ -72,8 +72,8 @@ nsg_config = {
 }
 
 
-admin_username = "azureadmin"
-admin_password = "strongpassword@123"
+admin_username = "****admin"
+admin_password = "strong**********@123"
 vm_size        = "Standard_B2als_v2"
 
 
